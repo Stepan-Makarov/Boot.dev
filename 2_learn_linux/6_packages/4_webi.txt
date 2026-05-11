@@ -1,0 +1,16 @@
+green_hill98@DesktopRTX:~$ curl -sS https://webi.sh/lsd | sh; \
+source ~/.config/envman/PATH.env
+
+green_hill98@DesktopRTX:~$ lsd --tree --classic worldbanc/private/transactions
+
+OUTPUT
+transactions
+├── 2020.csv
+├── 2021.csv
+├── 2022.csv
+├── 2023.csv
+└── backups
+    ├── 2020.csv
+    ├── 2021.csv
+    ├── 2022.csv
+    └── 2023.csv

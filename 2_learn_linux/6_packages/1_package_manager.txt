@@ -1,0 +1,14 @@
+green_hill98@DesktopRTX:~$ sudo apt update
+green_hill98@DesktopRTX:~$ sudo apt install neovim
+Do you want to continue? [Y/n] y
+green_hill98@DesktopRTX:~$ nvim --version
+
+OUTPUT
+NVIM v0.9.5
+Build type: Release
+LuaJIT 2.1.1703358377
+
+   system vimrc file: "$VIM/sysinit.vim"
+  fall-back for $VIM: "/usr/share/nvim"
+
+Run :checkhealth for more info

@@ -1,0 +1,7 @@
+green_hill98@DesktopRTX:~/worldbanc$ whoami
+green_hill98
+green_hill98@DesktopRTX:~/worldbanc$ sudo whoami
+[sudo] password for green_hill98:
+
+OUTPUT
+root

@@ -1,0 +1,18 @@
+green_hill98@DesktopRTX:~$ cd worldbanc
+green_hill98@DesktopRTX:~/worldbanc$ cd private/bin
+green_hill98@DesktopRTX:~/worldbanc/private/bin$ pwd
+/home/green_hill98/worldbanc/private/bin
+green_hill98@DesktopRTX:~/worldbanc/private/bin$ export PATH="$PATH:/home/green_hill98/worldbanc/private/bin"
+green_hill98@DesktopRTX:~/worldbanc/private/bin$ cd ~
+green_hill98@DesktopRTX:~$ worldbanc.sh
+
+OUTPUT
+Welcome to the worldbanc CLI tool!
+Please enter your name:
+Stepan
+Please enter your email:
+no
+============================================
+Your name is Stepan and your email is no
+Your response has not been recorded because this is just a local script.
+Goodbye!

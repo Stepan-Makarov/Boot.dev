@@ -1,0 +1,7 @@
+green_hill98@DesktopRTX:~$ cd worldbanc/public
+green_hill98@DesktopRTX:~/worldbanc/public$ man wc
+green_hill98@DesktopRTX:~/worldbanc/public$ wc -c pr_ideas.txt
+1098 pr_ideas.txt
+
+OUTPTU
+1098

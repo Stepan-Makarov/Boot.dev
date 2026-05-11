@@ -1,0 +1,33 @@
+green_hill98@DesktopRTX:~/worldbanc/private$ ls -l
+total 24
+drwxr-xr-x 2 green_hill98 green_hill98 4096 Jan 13  2025 bin
+drwxr-xr-x 4 green_hill98 green_hill98 4096 Jan 13  2025 cmd
+drwxr-xr-x 2 green_hill98 green_hill98 4096 Jan 13  2025 contacts
+drwxr-xr-x 2 green_hill98 green_hill98 4096 Jan 13  2025 customers
+drwxr-xr-x 2 green_hill98 green_hill98 4096 Jan 13  2025 logs
+drwxr-xr-x 3 green_hill98 green_hill98 4096 Jan 13  2025 transactions
+green_hill98@DesktopRTX:~/worldbanc/private$ chmod -R u=rwe, g=,o= DIRECTORY
+chmod: invalid mode: ‘u=rwe,’
+Try 'chmod --help' for more information.
+green_hill98@DesktopRTX:~/worldbanc/private$ chmod -R u=rwx, g=,o= DIRECTORY
+chmod: invalid mode: ‘u=rwx,’
+Try 'chmod --help' for more information.
+green_hill98@DesktopRTX:~/worldbanc/private$ chmod -R u=rwx,g=,o= DIRECTORY
+chmod: cannot access 'DIRECTORY': No such file or directory
+green_hill98@DesktopRTX:~/worldbanc/private$ chmod -R u=rwx,g=,o= .
+green_hill98@DesktopRTX:~/worldbanc/private$ ls -l
+total 24
+drwx------ 2 green_hill98 green_hill98 4096 Jan 13  2025 bin
+drwx------ 4 green_hill98 green_hill98 4096 Jan 13  2025 cmd
+drwx------ 2 green_hill98 green_hill98 4096 Jan 13  2025 contacts
+drwx------ 2 green_hill98 green_hill98 4096 Jan 13  2025 customers
+drwx------ 2 green_hill98 green_hill98 4096 Jan 13  2025 logs
+drwx------ 3 green_hill98 green_hill98 4096 Jan 13  2025 transactions
+green_hill98@DesktopRTX:~/worldbanc/private$ ls
+bin  cmd  contacts  customers  logs  transactions
+green_hill98@DesktopRTX:~/worldbanc/private$ cd ..
+green_hill98@DesktopRTX:~/worldbanc$ ls -l
+total 12
+
+OUTPUT
+drwx------

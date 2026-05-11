@@ -1,0 +1,8 @@
+green_hill98@DesktopRTX:~/worldbanc/private/logs$ cd ../..
+green_hill98@DesktopRTX:~/worldbanc$ find public/products -name "*join*"
+
+OUTPUT
+public/products/loans/jointloanshark.txt
+public/products/accounts/jointsavings.txt
+public/products/accounts/jointchecking.txt
+public/products/credit_cards/jointrewardsplux.txt

@@ -1,0 +1,5 @@
+green_hill98@DesktopRTX:~$ cd worldbanc/private/transactions
+green_hill98@DesktopRTX:~/worldbanc/private/transactions$ grep -R "Bob" --exclude-dir="backups" | wc -l
+
+OUTPUT
+3973

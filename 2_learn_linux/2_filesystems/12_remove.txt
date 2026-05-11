@@ -1,0 +1,19 @@
+green_hill98@DesktopRTX:~/worldbanc/public/products/investments$ cd ../../../private
+green_hill98@DesktopRTX:~/worldbanc/private$ ls
+bin  cmd  contacts  customers  logs  passwords  transactions
+green_hill98@DesktopRTX:~/worldbanc/private$ cat passwords/passwords.txt
+12345
+thepasswordonmyluggage
+f00f1ghters
+b00kBook
+b00kcaseBookcase
+pa$$w0rd
+correcthorsebatterystaple
+higlety7igelty
+1234person1234
+gandalfthegrey
+green_hill98@DesktopRTX:~/worldbanc/private$ rm -r passwords
+green_hill98@DesktopRTX:~/worldbanc/private$ ls
+
+OUTPUT
+bin  cmd  contacts  customers  logs  transactions

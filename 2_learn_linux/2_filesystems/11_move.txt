@@ -1,0 +1,8 @@
+green_hill98@DesktopRTX:~/worldbanc/public$ cd products/credit_cards
+green_hill98@DesktopRTX:~/worldbanc/public/products/credit_cards$ mv tbills.txt /home/green_hill98/worldbanc/public/products/investments
+green_hill98@DesktopRTX:~/worldbanc/public/products/credit_cards$ cd ..
+green_hill98@DesktopRTX:~/worldbanc/public/products$ cd investments
+green_hill98@DesktopRTX:~/worldbanc/public/products/investments$ ls
+
+OUTPUT
+tbills.txt

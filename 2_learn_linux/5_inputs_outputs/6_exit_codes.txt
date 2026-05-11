@@ -1,0 +1,13 @@
+green_hill98@DesktopRTX:~/worldbanc/private$ ./bin/warn.sh
+============================================
+=========== WORLDBANC WARNING ==============
+============================================
+
+============================================
+From:
+============================================
+WARN_MESSAGE is not set. Exiting with error.
+green_hill98@DesktopRTX:~/worldbanc/private$ echo $?
+
+OUTPUT
+69

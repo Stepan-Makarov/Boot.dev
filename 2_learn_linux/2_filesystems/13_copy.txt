@@ -1,0 +1,13 @@
+green_hill98@DesktopRTX:~/worldbanc/private$ cd transactions
+green_hill98@DesktopRTX:~/worldbanc/private/transactions$ ls
+2020.csv  2021.csv  2022.csv  2023.csv  backups
+green_hill98@DesktopRTX:~/worldbanc/private/transactions$ cd backups
+green_hill98@DesktopRTX:~/worldbanc/private/transactions/backups$ ls
+2021.csv  2022.csv  2023.csv
+green_hill98@DesktopRTX:~/worldbanc/private/transactions/backups$ cd ..
+green_hill98@DesktopRTX:~/worldbanc/private/transactions$ cp 2020.csv backups/
+green_hill98@DesktopRTX:~/worldbanc/private/transactions$ cd backups
+green_hill98@DesktopRTX:~/worldbanc/private/transactions/backups$ ls
+
+OUTPUT
+2020.csv  2021.csv  2022.csv  2023.csv

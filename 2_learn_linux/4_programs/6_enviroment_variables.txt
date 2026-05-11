@@ -1,0 +1,14 @@
+green_hill98@DesktopRTX:~/worldbanc/private/bin$ export WARN_MESSAGE="The auditor is here"
+green_hill98@DesktopRTX:~/worldbanc/private/bin$ export WARN_FROM_NAME="Your worst nightmare"
+green_hill98@DesktopRTX:~/worldbanc/private/bin$ .warn.sh
+.warn.sh: command not found
+green_hill98@DesktopRTX:~/worldbanc/private/bin$ ./warn.sh
+
+OUTPUT
+============================================
+=========== WORLDBANC WARNING ==============
+============================================
+The auditor is here
+============================================
+From: Your worst nightmare
+============================================

@@ -1,0 +1,21 @@
+green_hill98@DesktopRTX:~/worldbanc/private$ ls -l
+total 24
+drwx------ 2 green_hill98 green_hill98 4096 Jan 13  2025 bin
+drwx------ 4 green_hill98 green_hill98 4096 Jan 13  2025 cmd
+drwx------ 2 root         green_hill98 4096 Jan 13  2025 contacts
+drwx------ 2 green_hill98 green_hill98 4096 Jan 13  2025 customers
+drwx------ 2 green_hill98 green_hill98 4096 Jan 13  2025 logs
+drwx------ 3 green_hill98 green_hill98 4096 Jan 13  2025 transactions
+green_hill98@DesktopRTX:~/worldbanc/private$ cd contacts
+-bash: cd: contacts: Permission denied
+green_hill98@DesktopRTX:~/worldbanc/private$ cd contacts
+-bash: cd: contacts: Permission denied
+green_hill98@DesktopRTX:~/worldbanc/private$ cd contacts
+-bash: cd: contacts: Permission denied
+green_hill98@DesktopRTX:~/worldbanc/private$ rm -r contacts
+rm: cannot remove 'contacts': Permission denied
+green_hill98@DesktopRTX:~/worldbanc/private$ sudo rm -r contacts
+green_hill98@DesktopRTX:~/worldbanc/private$ ls
+
+OUTPUT
+bin  cmd  customers  logs  transactions

@@ -1,0 +1,10 @@
+green_hill98@DesktopRTX:~$ cd worldbanc/private/logs
+green_hill98@DesktopRTX:~/worldbanc/private/logs$ ls
+2024-01-10.log  2024-01-11.log  2024-01-12.log  2024-01-13.log  2024-01-14.log  2024-01-15.log  2024-01-16.log
+green_hill98@DesktopRTX:~/worldbanc/private/logs$ grep "CRITICAL" 2024-01-10.log
+
+OUTPUT
+2024-01-10 01:10:27 CRITICAL: Boots is loose in the server room.
+2024-01-10 05:58:18 CRITICAL: Server is on fire, please evacuate.
+2024-01-10 20:13:04 CRITICAL: Someone rm -rf'd the root directory.
+2024-01-10 20:19:37 CRITICAL: Database files are corrupt.

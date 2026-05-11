@@ -1,0 +1,17 @@
+green_hill98@DesktopRTX:~$ nano ~/.bashrc
+
+добавляю в конец команду export PATH="$PATH:/home/green_hill98/worldbanc/private/bin"
+нажимаю ctrl + O затем ctrl + X
+
+закрываю, затем опять открываю shel.
+
+green_hill98@DesktopRTX:~$ worldbanc.sh
+Welcome to the worldbanc CLI tool!
+Please enter your name:
+j
+Please enter your email:
+j
+============================================
+Your name is j and your email is j
+Your response has not been recorded because this is just a local script.
+Goodbye!

@@ -1,0 +1,17 @@
+green_hill98@DesktopRTX:~/worldbanc/private/bin$ ./malicious.sh force
+SIGINT ignored due to 'force' argument
+Doing scary stuff…
+HAHA! You can't stop me!
+
+green_hill98@DesktopRTX:~$ ps aux | grep malicious.sh
+green_h+     943  0.0  0.0   4756  3200 pts/0    S+   21:11   0:00 bash ./malicious.sh force
+green_h+     989  0.0  0.0   4096  1920 pts/2    S+   21:12   0:00 grep --color=auto malicious.sh
+green_hill98@DesktopRTX:~$ ps aux | head -n 1
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+green_hill98@DesktopRTX:~$ kill 943
+
+
+OUTPUT
+HAHA! You can't stop me!
+
+(Terminated)??? скорее всего не надо

@@ -1,0 +1,12 @@
+    1  echo "Hello world"
+    2  expr 123456 + 7890
+    3  echo "Hello world"
+    4  bankname="WorldBanc"
+    5  founded="1969"
+    6  ceo="Jeff Gates"
+    7  echo $WorldBanc was founded in $founded by $ceo
+    8  echo $bankname was founded in $founded by $ceo
+    9  department="engineering"
+   10  team="ops"
+   11  echo I work in $department on $team
+   12  history
